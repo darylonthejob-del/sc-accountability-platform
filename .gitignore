@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+streamlit.log
+generate_sample_data.py
+sample_student_data.xlsx
+sample_student_data.csv
